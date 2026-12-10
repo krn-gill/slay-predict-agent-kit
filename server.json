@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "money.slay/slay-predict",
+  "name": "money.slay/slay",
   "title": "Slay Predict",
   "description": "Search, quote and trade Polymarket and Hyperliquid HIP-4 prediction markets; $1,000 practice money.",
   "websiteUrl": "https://www.slay.money/ai/polymarket-mcp",
-  "version": "1.0.0",
+  "version": "1.3.0",
   "icons": [
     {
       "src": "https://www.slay.money/icon.svg",
