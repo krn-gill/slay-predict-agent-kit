@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "money.slay/slay-predict",
+  "title": "Slay Predict",
+  "description": "Search, quote and trade Polymarket and Hyperliquid HIP-4 prediction markets; $1,000 practice money.",
+  "websiteUrl": "https://www.slay.money/ai/polymarket-mcp",
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://www.slay.money/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.slay.money/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer spk_... Slay API key. Optional for search_markets, get_order_book and get_quote; required for practice and real trading tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/krn-gill/slay-predict-agent-kit",
+    "source": "github"
+  }
+}

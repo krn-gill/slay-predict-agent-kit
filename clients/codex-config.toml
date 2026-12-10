@@ -1,0 +1,3 @@
+[mcp_servers.slay]
+url = "https://www.slay.money/api/mcp"
+bearer_token_env_var = "SLAY_API_KEY"
