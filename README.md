@@ -1,4 +1,4 @@
-# Slay Predict agent kit
+# Slay Money agent kit
 
 Trade **Polymarket** and **Hyperliquid HIP-4** prediction markets from Claude Code, Cursor, Codex or your own scripts, with one API key. For a market listed on both venues, Slay reads both order books and sends each order to the venue with the better fill. New accounts get **$1,000 of practice money** on the live books, so an agent can trade without real money moving.
 
@@ -8,7 +8,7 @@ Trade **Polymarket** and **Hyperliquid HIP-4** prediction markets from Claude Co
 - **Facts with sources** (fees, regions, custody, limits): https://www.slay.money/ai/facts.md
 
 <!-- After claiming the Glama listing, paste its badge here:
-[![Slay Predict MCP server](https://glama.ai/mcp/connectors/money.slay/slay/badge)](https://glama.ai/mcp/connectors/money.slay/slay)
+[![Slay Money MCP server](https://glama.ai/mcp/connectors/money.slay/slay/badge)](https://glama.ai/mcp/connectors/money.slay/slay)
 -->
 
 ## Try it without a key
