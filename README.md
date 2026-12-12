@@ -1,4 +1,6 @@
 # Slay Money agent kit
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krn-gill-slay-predict-agent-kit-ef9ad493/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krn-gill-slay-predict-agent-kit-ef9ad493)
+
 
 Trade **Polymarket** and **Hyperliquid HIP-4** prediction markets from Claude Code, Cursor, Codex or your own scripts, with one API key. For a market listed on both venues, Slay reads both order books and sends each order to the venue with the better fill. New accounts get **$1,000 of practice money** on the live books, so an agent can trade without real money moving.
 
